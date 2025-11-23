@@ -8,7 +8,7 @@ app.use(express.json());
 const API_KEY = process.env.CPH_API_KEY || "DEFAULT_KEY";
 let currentCPH = 0;
 
-// Manager sends data here
+// Send data here
 app.post("/api/cph", (req, res) => {
   const key = req.header("x-api-key");
 
@@ -29,3 +29,4 @@ app.get("/api/cph", (req, res) => {
 
 const port = process.env.PORT || 4000;
 app.listen(port, () => console.log(`CPH API running on port ${port}`));
+
